@@ -1,2 +1,2 @@
-## [Hi there 👋](https://rentry.co/legallyblanc)
+## [rentry.co/legallyblanc](https://rentry.co/legallyblanc)
 
